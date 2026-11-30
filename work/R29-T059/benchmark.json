@@ -1,0 +1,144 @@
+{
+  "command": "python3 work/R29-T059/check.py",
+  "input_size_variable": "r*c cells (r rows, c columns)",
+  "timed_scope": "matrix generation plus Plotly figure construction; excludes imports, process startup, rendering, and correctness assertions",
+  "complexity_claim": "O(r*c) data-dependent construction work",
+  "measurement_interpretation": "Measured medians are nearly flat at these small sizes because figure setup dominates; do not infer a timing slope or threshold from this run.",
+  "repetitions_per_size": 5,
+  "tools": {
+    "python": "3.9.6",
+    "numpy": "2.0.2",
+    "plotly": "7.1.0"
+  },
+  "fixture_checks": [
+    {
+      "rows": 5,
+      "columns": 3,
+      "seed": 42,
+      "expected_matrix": [
+        [
+          38,
+          28,
+          14,
+          42,
+          7
+        ],
+        [
+          20,
+          38,
+          18,
+          22,
+          10
+        ],
+        [
+          10,
+          23,
+          35,
+          39,
+          23
+        ]
+      ],
+      "actual_matrix": [
+        [
+          38,
+          28,
+          14,
+          42,
+          7
+        ],
+        [
+          20,
+          38,
+          18,
+          22,
+          10
+        ],
+        [
+          10,
+          23,
+          35,
+          39,
+          23
+        ]
+      ],
+      "figure_matrix": [
+        [
+          38,
+          28,
+          14,
+          42,
+          7
+        ],
+        [
+          20,
+          38,
+          18,
+          22,
+          10
+        ],
+        [
+          10,
+          23,
+          35,
+          39,
+          23
+        ]
+      ]
+    },
+    {
+      "rows": 1,
+      "columns": 1,
+      "seed": 42,
+      "expected_matrix": [
+        [
+          38
+        ]
+      ],
+      "actual_matrix": [
+        [
+          38
+        ]
+      ],
+      "figure_matrix": [
+        [
+          38
+        ]
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "rows": 8,
+      "columns": 8,
+      "cells": 64,
+      "repetitions": 5,
+      "median_seconds": 0.018706708000000016,
+      "range_seconds": [
+        0.015265167000000024,
+        0.03406495799999998
+      ]
+    },
+    {
+      "rows": 16,
+      "columns": 16,
+      "cells": 256,
+      "repetitions": 5,
+      "median_seconds": 0.01488641700000004,
+      "range_seconds": [
+        0.014774208000000011,
+        0.015051957999999976
+      ]
+    },
+    {
+      "rows": 32,
+      "columns": 32,
+      "cells": 1024,
+      "repetitions": 5,
+      "median_seconds": 0.014962833000000009,
+      "range_seconds": [
+        0.014872333999999987,
+        0.02339524999999998
+      ]
+    }
+  ]
+}
