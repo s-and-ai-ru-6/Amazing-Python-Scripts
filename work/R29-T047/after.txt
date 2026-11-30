@@ -1,0 +1,8 @@
+Python 3.14.7
+Command: python3 work/R29-T047/check.py
+test_model_structure (__main__.NeuralNetworkTests.test_model_structure) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.015s
+
+OK

@@ -18,6 +18,15 @@ from tensorflow.keras.optimizers import RMSprop
 
 
 def NeuralNetwork(input_shape, output_shape):
+    """Build and compile a model with one output per action.
+
+    For two input features, the hidden layers have 512, 256, and 64
+    units. The linear output layer has two units when output_shape is 2.
+
+    >>> model = NeuralNetwork((2,), 2)
+    >>> print([layer.units for layer in model.layers if hasattr(layer, "units")])
+    [512, 256, 64, 2]
+    """
     model = Sequential()
     model.add(Input(input_shape))
     model.add(Dense(512, input_shape=input_shape,
