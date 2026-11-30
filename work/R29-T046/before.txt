@@ -1,0 +1,8 @@
+Python 3.14.7
+Command: python3 work/R29-T046/check.py
+test_elapsed_time_display (__main__.ElapsedTimeTests.test_elapsed_time_display) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
