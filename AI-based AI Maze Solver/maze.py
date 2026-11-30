@@ -3,6 +3,24 @@ import random
 
 
 class MazeSolver:
+    """A* grid maze solver with fixed start (0, 0) and goal (rows - 1, cols - 1).
+
+    Supported domain and boundaries (lines 24-42, 47-77):
+      - Expects a non-empty rectangular 2D sequence where falsy cells (0/False)
+        are passable and truthy cells (1/True) are walls.
+      - Empty outer sequence ``[]`` raises ``IndexError`` at line 27
+        (``len(maze[0])``).
+      - Empty inner row ``[[]]`` yields ``rows=1, cols=0, goal=(0, -1)``;
+        ``solve()`` returns ``None`` (line 77).
+      - Smallest valid non-empty grid is 1x1 (e.g. ``[[0]]``), where
+        ``start == goal == (0, 0)`` and ``solve()`` returns ``[(0, 0)]``.
+      - Blocked or unreachable goal returns ``None`` (line 77); input ``maze``
+        is never mutated by ``MazeSolver``. Note: for multi-step grids, line 61
+        currently follows integer ``g_score[current]``, so ``solve()`` returns
+        ``[self.goal]`` when ``self.goal`` is reached.
+      - See ``test_maze_solver.py`` for boundary regression tests.
+    """
+
     def __init__(self, maze):
         self.maze = maze
         self.rows = len(maze)

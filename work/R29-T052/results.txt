@@ -1,0 +1,22 @@
+R29-T052 check results
+Command: python3 work/R29-T052/check.py
+Python: 3.9.6
+unittest (standard library); no external dependencies mocked
+Tests run: 9
+Failures: 0, Errors: 0
+Status: PASS
+
+test_boundary_1x1_blocked_cell_still_at_goal (test_maze_solver.MazeSolverBoundaryTests) ... ok
+test_boundary_1x2_open_and_blocked (test_maze_solver.MazeSolverBoundaryTests) ... ok
+test_boundary_empty_inner_row_returns_none (test_maze_solver.MazeSolverBoundaryTests) ... ok
+test_get_neighbors_out_of_bounds_node_raises (test_maze_solver.MazeSolverBoundaryTests) ... ok
+test_ordinary_3x3_maze_and_no_input_mutation (test_maze_solver.MazeSolverBoundaryTests) ... ok
+test_ordinary_3x3_unreachable_goal_returns_none (test_maze_solver.MazeSolverBoundaryTests) ... ok
+test_smallest_valid_1x1_open (test_maze_solver.MazeSolverBoundaryTests) ... ok
+test_unsupported_empty_maze_raises_index_error (test_maze_solver.MazeSolverBoundaryTests) ... ok
+test_unsupported_ragged_maze_raises_index_error (test_maze_solver.MazeSolverBoundaryTests) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK
