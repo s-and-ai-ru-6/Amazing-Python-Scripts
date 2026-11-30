@@ -8,6 +8,11 @@ window.geometry('300x140')
 
 
 def image1():  # getting image 1
+    # Reads the chosen file as a BGR uint8 image and resizes it to
+    # 500 x 500. Example: a 1 x 1 image of colour (10, 20, 30) becomes
+    # a 500 x 500 x 3 image where every pixel is (10, 20, 30).
+    # If the picker is cancelled, imread returns None and resize raises
+    # cv2.error. Checked by test_image1.py.
     photo1 = askopenfilename()
     global img1
     img1 = cv2.imread(photo1)

@@ -1,0 +1,47 @@
+R29-T033 check results
+Command: ~/snai/.venv/bin/python work/R29-T033/check.py
+Python: 3.14.6
+OpenCV: 5.1.0, numpy: 2.5.5
+unittest (standard library); tkinter and file picker faked
+Tests run: 6
+Failures: 0, Errors: 0
+Reference table: 24 inputs, all OK
+Status: PASS
+
+Input (h x w, BGR colour) | expected | actual
+    1x1     (10, 20, 30)     expected 500x500x3 all (10, 20, 30)     actual 500x500x3 [[10, 20, 30]] -> OK
+    1x1     (0, 0, 0)        expected 500x500x3 all (0, 0, 0)        actual 500x500x3 [[0, 0, 0]] -> OK
+    1x1     (255, 255, 255)  expected 500x500x3 all (255, 255, 255)  actual 500x500x3 [[255, 255, 255]] -> OK
+    1x2     (1, 2, 3)        expected 500x500x3 all (1, 2, 3)        actual 500x500x3 [[1, 2, 3]] -> OK
+    2x1     (200, 100, 50)   expected 500x500x3 all (200, 100, 50)   actual 500x500x3 [[200, 100, 50]] -> OK
+    2x2     (0, 128, 255)    expected 500x500x3 all (0, 128, 255)    actual 500x500x3 [[0, 128, 255]] -> OK
+    3x5     (7, 77, 177)     expected 500x500x3 all (7, 77, 177)     actual 500x500x3 [[7, 77, 177]] -> OK
+    5x3     (255, 0, 0)      expected 500x500x3 all (255, 0, 0)      actual 500x500x3 [[255, 0, 0]] -> OK
+    7x7     (0, 255, 0)      expected 500x500x3 all (0, 255, 0)      actual 500x500x3 [[0, 255, 0]] -> OK
+   10x1     (0, 0, 255)      expected 500x500x3 all (0, 0, 255)      actual 500x500x3 [[0, 0, 255]] -> OK
+    1x10    (90, 90, 90)     expected 500x500x3 all (90, 90, 90)     actual 500x500x3 [[90, 90, 90]] -> OK
+   16x9     (12, 34, 56)     expected 500x500x3 all (12, 34, 56)     actual 500x500x3 [[12, 34, 56]] -> OK
+    9x16    (65, 43, 21)     expected 500x500x3 all (65, 43, 21)     actual 500x500x3 [[65, 43, 21]] -> OK
+   32x32    (128, 128, 128)  expected 500x500x3 all (128, 128, 128)  actual 500x500x3 [[128, 128, 128]] -> OK
+  100x100   (99, 0, 99)      expected 500x500x3 all (99, 0, 99)      actual 500x500x3 [[99, 0, 99]] -> OK
+  250x250   (40, 50, 60)     expected 500x500x3 all (40, 50, 60)     actual 500x500x3 [[40, 50, 60]] -> OK
+  499x500   (5, 6, 7)        expected 500x500x3 all (5, 6, 7)        actual 500x500x3 [[5, 6, 7]] -> OK
+  500x499   (8, 9, 10)       expected 500x500x3 all (8, 9, 10)       actual 500x500x3 [[8, 9, 10]] -> OK
+  500x500   (11, 12, 13)     expected 500x500x3 all (11, 12, 13)     actual 500x500x3 [[11, 12, 13]] -> OK
+  501x500   (14, 15, 16)     expected 500x500x3 all (14, 15, 16)     actual 500x500x3 [[14, 15, 16]] -> OK
+  500x501   (17, 18, 19)     expected 500x500x3 all (17, 18, 19)     actual 500x500x3 [[17, 18, 19]] -> OK
+  480x640   (220, 180, 140)  expected 500x500x3 all (220, 180, 140)  actual 500x500x3 [[220, 180, 140]] -> OK
+  720x1280  (30, 60, 90)     expected 500x500x3 all (30, 60, 90)     actual 500x500x3 [[30, 60, 90]] -> OK
+ 1000x3     (250, 1, 125)    expected 500x500x3 all (250, 1, 125)    actual 500x500x3 [[250, 1, 125]] -> OK
+
+test_cancelled_picker_current_behaviour (test_image1.Image1Tests.test_cancelled_picker_current_behaviour) ... ok
+test_file_on_disk_is_not_changed (test_image1.Image1Tests.test_file_on_disk_is_not_changed) ... ok
+test_grey_image_becomes_3_channels (test_image1.Image1Tests.test_grey_image_becomes_3_channels) ... ok
+test_matches_reference_for_24_inputs (test_image1.Image1Tests.test_matches_reference_for_24_inputs) ... ok
+test_ordinary_two_halves (test_image1.Image1Tests.test_ordinary_two_halves) ... ok
+test_smallest_one_pixel (test_image1.Image1Tests.test_smallest_one_pixel) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.037s
+
+OK
