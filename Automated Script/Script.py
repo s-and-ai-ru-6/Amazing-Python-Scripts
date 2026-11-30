@@ -31,6 +31,10 @@ if __name__ == '__main__':
         "Enter the destination directory for the backup: ")
 
     automated_backup(source_directory, destination_directory)
-  '''
-  To use the script, copy the code into a Python file (e.g., backup_script.py) and run it using a Python interpreter. The script will prompt you to enter the source and destination directories. After entering the directories, it will initiate the backup process and copy the files and folders from the source directory to the specified destination directory.
-  '''
+
+# Note: line 8 (`if not os.path.exists(source_dir)`) is protected by
+# test_script.py::test_ordinary_file_is_copied. Dropping `not` there
+# would make every real backup stop early.
+'''
+To use the script, copy the code into a Python file (e.g., backup_script.py) and run it using a Python interpreter. The script will prompt you to enter the source and destination directories. After entering the directories, it will initiate the backup process and copy the files and folders from the source directory to the specified destination directory.
+'''

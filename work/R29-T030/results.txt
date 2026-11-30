@@ -1,0 +1,74 @@
+R29-T030 check results
+Command: python3 work/R29-T030/check.py
+Python: 3.14.6
+unittest (standard library), temp folders for file I/O
+
+ORIGINAL Script.py
+  Tests run: 4, Failures: 0, Errors: 0
+
+MUTANT (line 8): 'if not os.path.exists(source_dir):' -> 'if os.path.exists(source_dir):'
+  Line 8 found as expected: True
+  Tests run: 4, Failures: 3, Errors: 0
+  Failed tests: test_missing_source, test_ordinary_file_is_copied, test_smallest_empty_source
+  Named test test_ordinary_file_is_copied failed with AssertionError: True
+
+Status: PASS
+
+---- original log ----
+test_missing_source (test_script.AutomatedBackupTests.test_missing_source) ... ok
+test_module_loads (test_script.AutomatedBackupTests.test_module_loads) ... ok
+test_ordinary_file_is_copied (test_script.AutomatedBackupTests.test_ordinary_file_is_copied) ... ok
+test_smallest_empty_source (test_script.AutomatedBackupTests.test_smallest_empty_source) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+
+---- mutant log ----
+test_missing_source (test_script.AutomatedBackupTests.test_missing_source) ... FAIL
+test_module_loads (test_script.AutomatedBackupTests.test_module_loads) ... ok
+test_ordinary_file_is_copied (test_script.AutomatedBackupTests.test_ordinary_file_is_copied) ... FAIL
+test_smallest_empty_source (test_script.AutomatedBackupTests.test_smallest_empty_source) ... FAIL
+
+======================================================================
+FAIL: test_missing_source (test_script.AutomatedBackupTests.test_missing_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yashgupta/snai/R29-T030/Automated Script/test_script.py", line 103, in test_missing_source
+    self.assertEqual(out, "Source directory '%s' does not exist.\n"
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     % src)
+                     ^^^^^^
+AssertionError: 'Backup completed successfully!\n' != "Source directory '/var/folders/d5/k7qmbj[58 chars]t.\n"
+- Backup completed successfully!
++ Source directory '/var/folders/d5/k7qmbj914h126j54_6dz2cfr0000gn/T/tmpw85n4afk/nope' does not exist.
+
+
+======================================================================
+FAIL: test_ordinary_file_is_copied (test_script.AutomatedBackupTests.test_ordinary_file_is_copied)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yashgupta/snai/R29-T030/Automated Script/test_script.py", line 86, in test_ordinary_file_is_copied
+    self.assertTrue(os.path.isfile(copied),
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+                    "a.txt was not copied (line 8 condition?)")
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : a.txt was not copied (line 8 condition?)
+
+======================================================================
+FAIL: test_smallest_empty_source (test_script.AutomatedBackupTests.test_smallest_empty_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yashgupta/snai/R29-T030/Automated Script/test_script.py", line 72, in test_smallest_empty_source
+    self.assertEqual(out, DONE)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^
+AssertionError: "Source directory '/var/folders/d5/k7qmbj[57 chars]t.\n" != 'Backup completed successfully!\n'
+- Source directory '/var/folders/d5/k7qmbj914h126j54_6dz2cfr0000gn/T/tmpa1uh13xo/src' does not exist.
++ Backup completed successfully!
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+FAILED (failures=3)
