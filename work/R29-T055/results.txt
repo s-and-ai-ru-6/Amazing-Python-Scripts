@@ -1,0 +1,26 @@
+R29-T055 check results
+Command: python3 work/R29-T055/check.py
+Python: 3.9.6
+unittest (standard library); psutil mocked / injected via sensors_fn
+Tests run: 6
+Failures: 0, Errors: 0
+Status: PASS
+
+Fixture | expected | actual
+smallest_fresh_1 ({coretemp:[0.0]})      | 0.0 | 0.0
+smallest_fresh_2 ({coretemp:[0.0]})      | 0.0 | 0.0
+ordinary ({coretemp:[57.5, 61.0]})       | 57.5 | 57.5
+missing_key ({})                         | 'NA' | 'NA'
+smallest_after_other ({coretemp:[0.0]})  | 0.0 | 0.0
+
+test_default_parameter_preserves_psutil_caller (test_cpu_temperature.GetCpuTemperatureTests) ... ok
+test_missing_or_empty_coretemp_returns_na (test_cpu_temperature.GetCpuTemperatureTests) ... ok
+test_ordinary_input_literal_selects_first_coretemp (test_cpu_temperature.GetCpuTemperatureTests) ... ok
+test_smallest_fixture_after_other_valid_inputs_is_isolated (test_cpu_temperature.GetCpuTemperatureTests) ... ok
+test_smallest_fixture_twice_in_fresh_isolated_state (test_cpu_temperature.GetCpuTemperatureTests) ... ok
+test_smallest_valid_input_literal (test_cpu_temperature.GetCpuTemperatureTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK

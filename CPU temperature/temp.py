@@ -1,18 +1,27 @@
+from __future__ import annotations
+
 import psutil
 
 # Function to retrieve CPU temperature
 
 
-def get_cpu_temperature() -> float | str:
-    """A function which returns the temperature of the CPU
+def get_cpu_temperature(sensors_fn=None) -> float | str:
+    """A function which returns the temperature of the CPU.
+
+    Args:
+        sensors_fn: Optional zero-arg callable returning a mapping like
+            ``psutil.sensors_temperatures()``. Defaults to
+            ``psutil.sensors_temperatures`` so existing callers are unchanged.
 
     Returns:
         float | str: The temperature value in Celsius or 'NA' if temperature info. is unavailable
     """
+    if sensors_fn is None:
+        sensors_fn = psutil.sensors_temperatures
     try:
-        # Retrieve temperature information using psutil
+        # Retrieve temperature information using sensors_fn (default: psutil)
         # and access the first temperature value from the 'coretemp' key
-        temperature = psutil.sensors_temperatures()['coretemp'][0].current
+        temperature = sensors_fn()['coretemp'][0].current
         return temperature
     except (KeyError, IndexError):
         # Handle cases where temperature information is not available
