@@ -1,13 +1,15 @@
 import random
 
 
+def _format_board_row(board, positions):
+    """Format one row using the board's existing 1-based position map."""
+    return '| ' + ' | '.join(board[position] for position in positions) + ' |'
+
+
 def display_board(board):
-    print('-------------')
-    print('| ' + board[7] + ' | ' + board[8] + ' | ' + board[9] + ' |')
-    print('-------------')
-    print('| ' + board[4] + ' | ' + board[5] + ' | ' + board[6] + ' |')
-    print('-------------')
-    print('| ' + board[1] + ' | ' + board[2] + ' | ' + board[3] + ' |')
+    for positions in ((7, 8, 9), (4, 5, 6), (1, 2, 3)):
+        print('-------------')
+        print(_format_board_row(board, positions))
     print('-------------')
 
 
