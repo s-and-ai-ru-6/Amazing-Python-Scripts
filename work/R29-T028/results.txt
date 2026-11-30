@@ -1,0 +1,17 @@
+R29-T028 check results
+Command: python3 work/R29-T028/check.py
+Python: 3.14.6
+unittest (standard library); Pillow stubbed, not needed
+Tests run: 4
+Failures: 0, Errors: 0
+Status: PASS
+
+test_closed_stdout_error_propagates_then_works (test_home.HomeTests.test_closed_stdout_error_propagates_then_works) ... ok
+test_extra_argument_raises_typeerror_then_works (test_home.HomeTests.test_extra_argument_raises_typeerror_then_works) ... ok
+test_ordinary_repeated_call_is_same (test_home.HomeTests.test_ordinary_repeated_call_is_same) ... ok
+test_smallest_input_returns_none_and_prints_menu (test_home.HomeTests.test_smallest_input_returns_none_and_prints_menu) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
