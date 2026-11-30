@@ -1,0 +1,10 @@
+Python 3.14.7
+Command: python3 work/R29-T045/check.py
+test_setter_failure_updates_status (__main__.ChangeWallpaperTests.test_setter_failure_updates_status) ... ok
+test_short_path_after_another_valid_path (__main__.ChangeWallpaperTests.test_short_path_after_another_valid_path) ... ok
+test_short_path_twice_in_fresh_state (__main__.ChangeWallpaperTests.test_short_path_twice_in_fresh_state) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
