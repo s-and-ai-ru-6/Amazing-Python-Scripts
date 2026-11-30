@@ -33,3 +33,27 @@
    
    Amit Kumar Mishra
 
+## Safe executable example
+
+This example runs `FacebookLogin` with a fake WebDriver, so it records the
+form flow without opening a browser or contacting Facebook. It uses no group
+IDs and cannot post to a group.
+
+Run from the repository root:
+
+```python
+from runpy import run_path
+
+demonstrate_login = run_path("work/R29-T057/example.py")["demonstrate_login"]
+print(demonstrate_login("learner@example.test", "example-only"))
+```
+
+Expected output:
+
+```text
+['navigate:https://www.facebook.com/login.php', 'email:learner@example.test', 'password:example-only', 'click:loginbutton']
+```
+
+The trace shows the intermediate form inputs and final button action. Do not
+put real credentials in this example.
+
