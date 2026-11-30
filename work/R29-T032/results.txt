@@ -1,0 +1,20 @@
+R29-T032 check results
+Command: python3 work/R29-T032/check.py
+Python: 3.14.6
+unittest (standard library); input() and random mocked
+Tests run: 7
+Failures: 0, Errors: 0
+Status: PASS
+
+test_domain_matches_deck_exactly (test_card.CardBoundaryTests.test_domain_matches_deck_exactly) ... ok
+test_every_supported_card (test_card.CardBoundaryTests.test_every_supported_card) ... ok
+test_first_boundary_two_of_hearts (test_card.CardBoundaryTests.test_first_boundary_two_of_hearts) ... ok
+test_last_boundary_ace_of_clubs (test_card.CardBoundaryTests.test_last_boundary_ace_of_clubs) ... ok
+test_ordinary_seven_of_spades (test_card.CardBoundaryTests.test_ordinary_seven_of_spades) ... ok
+test_outside_ranks_are_stored_but_not_scored (test_card.CardBoundaryTests.test_outside_ranks_are_stored_but_not_scored) ... ok
+test_outside_suit_is_not_checked (test_card.CardBoundaryTests.test_outside_suit_is_not_checked) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+OK

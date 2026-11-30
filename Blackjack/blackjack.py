@@ -8,6 +8,14 @@ playing = True
 # CLASSES
 
 class Card:  # Creates all the cards
+    """One playing card.
+
+    Supported values: suit in Deck.suits ('Hearts' ... 'Clubs') and
+    rank in Deck.ranks ('Two' ... 'Ace'), so 52 cards in total.
+    Card itself does not check its values. A rank outside Deck.ranks
+    (for example 'One' or 'ace') can be made and printed, but
+    Hand.add_card raises KeyError for it. See test_card.py.
+    """
 
     def __init__(self, suit, rank):
         self.suit = suit
