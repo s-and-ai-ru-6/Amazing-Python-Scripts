@@ -1,0 +1,54 @@
+R29-T050 check results
+Command: python3 work/R29-T050/check.py
+Python: 3.9.6
+unittest (standard library); tkinter replaced by fake recording widgets
+
+ORIGINAL Calendar_gui.py
+  Tests run: 4, Failures: 0, Errors: 0
+
+MUTANT (line 22): 'cal_data = calendar.calendar(find_year)' -> 'cal_data = calendar.calendar(find_year + 1)'
+  Tests run: 4, Failures: 2, Errors: 0
+  Failed tests: test_ordinary_leap_year_2024_renders_exact_calendar, test_smallest_valid_year_1_renders_exact_calendar
+  Protected named regressions caught mutant: True
+
+Status: PASS
+
+---- original log ----
+test_invalid_non_integer_year_raises_value_error (test_calendar_gui.ShowCalTests) ... ok
+test_ordinary_leap_year_2024_renders_exact_calendar (test_calendar_gui.ShowCalTests) ... ok
+test_repeated_equivalent_calls_under_controlled_state (test_calendar_gui.ShowCalTests) ... ok
+test_smallest_valid_year_1_renders_exact_calendar (test_calendar_gui.ShowCalTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.006s
+
+OK
+
+---- mutant log ----
+test_invalid_non_integer_year_raises_value_error (test_calendar_gui.ShowCalTests) ... ok
+test_ordinary_leap_year_2024_renders_exact_calendar (test_calendar_gui.ShowCalTests) ... FAIL
+test_repeated_equivalent_calls_under_controlled_state (test_calendar_gui.ShowCalTests) ... ok
+test_smallest_valid_year_1_renders_exact_calendar (test_calendar_gui.ShowCalTests) ... FAIL
+
+======================================================================
+FAIL: test_ordinary_leap_year_2024_renders_exact_calendar (test_calendar_gui.ShowCalTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Calendar GUI/test_calendar_gui.py", line 197, in test_ordinary_leap_year_2024_renders_exact_calendar
+    self.assertEqual(labels[1][2]["text"], EXPECTED_CAL_2024)
+AssertionError: '    [28 chars]  2025\n\n      January                   Febr[2095 chars]31\n' != '    [28 chars]  2024\n\n      January                   Febr[2125 chars]31\n'
+Diff is 4338 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_smallest_valid_year_1_renders_exact_calendar (test_calendar_gui.ShowCalTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Calendar GUI/test_calendar_gui.py", line 184, in test_smallest_valid_year_1_renders_exact_calendar
+    self.assertEqual(labels[1][2]["text"], EXPECTED_CAL_1)
+AssertionError: '    [26 chars]     2\n\n      January                   Febr[2125 chars]31\n' != '    [26 chars]     1\n\n      January                   Febr[2071 chars]31\n'
+Diff is 4497 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.023s
+
+FAILED (failures=2)

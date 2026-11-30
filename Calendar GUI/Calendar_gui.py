@@ -60,3 +60,11 @@ if __name__ == "__main__":
     Exit.grid(row=7, column=1)
 
     gui.mainloop()
+
+
+# Protected condition (checked by test_calendar_gui.py):
+#   line 22 (`cal_data = calendar.calendar(find_year)`) renders the requested
+#   year rather than an off-by-one year (e.g. `find_year + 1`), verified by
+#   `test_smallest_valid_year_1_renders_exact_calendar` and
+#   `test_ordinary_leap_year_2024_renders_exact_calendar`.
+
