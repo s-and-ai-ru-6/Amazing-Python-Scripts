@@ -37,3 +37,11 @@ webdriver.Firefox(executable_path=
 
 you can check the working of the bot: 
 https://user-images.githubusercontent.com/61947484/103747705-1029fb00-5029-11eb-8307-fcef2c8a3048.mp4
+
+### Representative Result (Checked by `test_autofill_reference.py`)
+
+Note: the automation script in this folder is `test.py` (which reads `input.csv`).
+For a single-row CSV input `name,email,phone_number\nAda,ada@example.com,555-0100\n`:
+1. `test.py` opens the form URL once and reads `input.csv` in row order without modifying the file.
+2. For row 0, it types `"Ada"` into `inputName`, `"ada@example.com"` into `inputEmailID`, and `"555-0100"` into `inputPhone`, clicks `Submit`, navigates `back()`, and finally calls `quit()`.
+3. For a header-only CSV (0 rows), no form fields are typed or submitted and `quit()` is still called once.

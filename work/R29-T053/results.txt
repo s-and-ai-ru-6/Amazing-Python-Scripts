@@ -1,0 +1,42 @@
+R29-T053 check results
+Command: python3 work/R29-T053/check.py
+Python: 3.9.6
+unittest (standard library); selenium.webdriver.Firefox and time.sleep mocked
+Tests run: 4
+Failures: 0, Errors: 0
+Reference table: 22 inputs, all OK
+Status: PASS
+
+Case | expected | actual | match
+01_header_only_empty           | expected=0 rows | actual=0 rows | OK
+02_smallest_1_row_minimal      | expected=1 rows | actual=1 rows | OK
+03_smallest_1_row_ada          | expected=1 rows | actual=1 rows | OK
+04_no_trailing_newline         | expected=1 rows | actual=1 rows | OK
+05_crlf_line_endings           | expected=1 rows | actual=1 rows | OK
+06_two_rows                    | expected=2 rows | actual=2 rows | OK
+07_three_rows_preserves_order  | expected=3 rows | actual=3 rows | OK
+08_duplicate_rows              | expected=2 rows | actual=2 rows | OK
+09_quoted_comma_in_name        | expected=1 rows | actual=1 rows | OK
+10_quoted_spaces_in_fields     | expected=1 rows | actual=1 rows | OK
+11_empty_name_field            | expected=1 rows | actual=1 rows | OK
+12_empty_email_field           | expected=1 rows | actual=1 rows | OK
+13_empty_phone_field           | expected=1 rows | actual=1 rows | OK
+14_all_empty_values_row        | expected=1 rows | actual=1 rows | OK
+15_reordered_columns           | expected=1 rows | actual=1 rows | OK
+16_extra_unused_column         | expected=1 rows | actual=1 rows | OK
+17_unicode_characters          | expected=1 rows | actual=1 rows | OK
+18_plus_and_dots_in_email      | expected=1 rows | actual=1 rows | OK
+19_single_quote_in_name        | expected=1 rows | actual=1 rows | OK
+20_four_rows                   | expected=4 rows | actual=4 rows | OK
+21_five_rows                   | expected=5 rows | actual=5 rows | OK
+22_ordinary_bundled_six_rows   | expected=6 rows | actual=6 rows | OK
+
+test_matches_reference_table_for_22_inputs (test_autofill_reference.AutoFillReferenceTests) ... ok
+test_missing_required_column_raises_key_error (test_autofill_reference.AutoFillReferenceTests) ... ok
+test_ordinary_bundled_input_csv (test_autofill_reference.AutoFillReferenceTests) ... ok
+test_smallest_valid_input_literal (test_autofill_reference.AutoFillReferenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.018s
+
+OK
