@@ -1,0 +1,27 @@
+R29-T029 check results
+Command: python3 work/R29-T029/check.py
+Python: 3.14.6 on macOS-27.2.1-arm64-arm-64bit-Mach-O
+unittest (standard library); requests + bs4 faked
+Tests run: 4
+Failures: 0, Errors: 0
+Experiment correctness: PASS
+Status: PASS
+
+Complexity experiment (seed 29, 5 repeats, fresh input each)
+n = number of .restaurant elements
+       n  expected find    actual find    median ms       min ms       max ms
+     100            500            500        0.122        0.120        0.245
+    1000           5000           5000        1.054        1.049        1.160
+   10000          50000          50000       10.699       10.196       10.914
+
+Timings are observations only (no time limit).
+
+test_find_calls_are_5_per_restaurant (test_restaurants.EazyDinerTests.test_find_calls_are_5_per_restaurant) ... ok
+test_location_is_not_changed (test_restaurants.EazyDinerTests.test_location_is_not_changed) ... ok
+test_ordinary_input_one_restaurant (test_restaurants.EazyDinerTests.test_ordinary_input_one_restaurant) ... ok
+test_smallest_input_empty_page (test_restaurants.EazyDinerTests.test_smallest_input_empty_page) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

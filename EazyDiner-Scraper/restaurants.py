@@ -45,6 +45,11 @@ class EazyDiner:
             restaurant_data = {"restaurants": []}
 
             restaurants = soup.select(".restaurant")
+            # Complexity: O(n) for this loop, n = number of `.restaurant`
+            # elements. Each one costs exactly 5 find() calls and 1 append
+            # (worst case and observed). Not counted: the network call and
+            # HTML parsing above, which depend on page size, not on n.
+            # Checked by test_restaurants.py.
             for r in restaurants:
                 name = r.find("h3", class_="res_name").getText().strip()
                 location = r.find("h3", class_="res_loc").getText().strip()
