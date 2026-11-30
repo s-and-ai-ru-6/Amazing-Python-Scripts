@@ -34,3 +34,13 @@ while True:
         print("You were below the number!")
 
 print("You got it in", guesses, "guesses")
+
+# Invariant (checked by test_numberguess_invariants.py):
+#   - For any digit string top_of_range representing an integer N >= 1 (lines 5-13),
+#     random_number satisfies 0 <= random_number <= N (line 15).
+#   - Each iteration of the guessing loop (lines 18-34) reads one guess and
+#     increments guesses by 1 (lines 19-20), emitting 'You were above the number!'
+#     iff guess > random_number, 'You were below the number!' iff guess < random_number,
+#     or 'You got it! ' on equality, ending with 'You got it in <guesses> guesses'
+#     where total input() calls == 1 + guesses (lines 3, 19-20, 36).
+

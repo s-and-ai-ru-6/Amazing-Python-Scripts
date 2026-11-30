@@ -1,0 +1,1009 @@
+R29-T054 check results
+Command: python3 work/R29-T054/check.py
+Python: 3.9.6
+unittest (standard library); builtins.input, builtins.quit, random.seed controlled
+
+ORIGINAL numberguess.py
+  Tests run: 4, Failures: 0, Errors: 0 (120 seeded property trials)
+
+BROKEN-INVARIANT TEMP COPY (line 19: 'guesses += 1' -> 'guesses += 2')
+  Tests run: 4, Failures: 122, Errors: 0 (expected failure: True)
+
+Status: PASS
+
+---- original log ----
+test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) ... ok
+test_invalid_top_of_range_quits_before_guessing (test_numberguess_invariants.NumberGuessInvariantTests) ... ok
+test_ordinary_input_literal_hints_and_count (test_numberguess_invariants.NumberGuessInvariantTests) ... ok
+test_smallest_valid_input_literal (test_numberguess_invariants.NumberGuessInvariantTests) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.008s
+
+OK
+
+---- broken-invariant log ----
+test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) ... test_invalid_top_of_range_quits_before_guessing (test_numberguess_invariants.NumberGuessInvariantTests) ... ok
+test_ordinary_input_literal_hints_and_count (test_numberguess_invariants.NumberGuessInvariantTests) ... FAIL
+test_smallest_valid_input_literal (test_numberguess_invariants.NumberGuessInvariantTests) ... FAIL
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=0, top=1, seed=73391)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 2 != 1
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=1, top=350, seed=75952)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=2, top=54, seed=79815)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=3, top=220, seed=55172)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=4, top=360, seed=47815)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 6 != 3
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=5, top=345, seed=55920)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=6, top=343, seed=24183)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=7, top=195, seed=706)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=8, top=360, seed=87334)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=9, top=336, seed=37054)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=10, top=71, seed=52360)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=11, top=177, seed=83468)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=12, top=446, seed=17857)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=13, top=242, seed=5935)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 4 != 2
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=14, top=54, seed=2394)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=15, top=245, seed=99432)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=16, top=152, seed=26575)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=17, top=289, seed=14900)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 6 != 3
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=18, top=432, seed=95193)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=19, top=144, seed=60240)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=20, top=385, seed=52369)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=21, top=396, seed=17467)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=22, top=35, seed=8862)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 6 != 3
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=23, top=354, seed=70722)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=24, top=156, seed=52715)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=25, top=221, seed=20475)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=26, top=421, seed=72770)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=27, top=231, seed=33104)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=28, top=462, seed=93032)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=29, top=160, seed=34193)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=30, top=33, seed=26679)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=31, top=222, seed=10897)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=32, top=190, seed=41086)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=33, top=126, seed=69237)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=34, top=40, seed=36177)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 6 != 3
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=35, top=425, seed=27498)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=36, top=449, seed=17438)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=37, top=126, seed=35331)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=38, top=175, seed=41129)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=39, top=63, seed=56797)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=40, top=496, seed=25617)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=41, top=70, seed=66837)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=42, top=462, seed=44345)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=43, top=91, seed=24497)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=44, top=82, seed=14707)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=45, top=162, seed=52033)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=46, top=303, seed=48493)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=47, top=465, seed=86261)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=48, top=249, seed=40068)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=49, top=253, seed=64365)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=50, top=179, seed=27946)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=51, top=148, seed=50423)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=52, top=120, seed=92424)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=53, top=45, seed=69612)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=54, top=188, seed=8559)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=55, top=64, seed=74477)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=56, top=409, seed=26630)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=57, top=331, seed=67762)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=58, top=366, seed=57501)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=59, top=351, seed=51211)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=60, top=293, seed=7728)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=61, top=369, seed=56649)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=62, top=247, seed=84882)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=63, top=162, seed=52973)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=64, top=400, seed=54735)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=65, top=364, seed=12094)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=66, top=184, seed=79074)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=67, top=323, seed=47620)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=68, top=302, seed=49986)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=69, top=481, seed=40860)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=70, top=303, seed=44336)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=71, top=164, seed=84857)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=72, top=89, seed=76767)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=73, top=242, seed=14787)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=74, top=173, seed=57419)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=75, top=164, seed=92341)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=76, top=342, seed=28404)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=77, top=32, seed=19359)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 6 != 3
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=78, top=166, seed=37553)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=79, top=374, seed=96945)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=80, top=264, seed=15366)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=81, top=161, seed=86919)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=82, top=59, seed=81436)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=83, top=474, seed=45160)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=84, top=172, seed=14199)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=85, top=5, seed=44562)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 4 != 2
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=86, top=259, seed=75416)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=87, top=271, seed=94663)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=88, top=162, seed=81115)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=89, top=107, seed=10497)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 8 != 4
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=90, top=498, seed=15742)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=91, top=156, seed=62833)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=92, top=76, seed=74184)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=93, top=230, seed=54333)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=94, top=406, seed=40088)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=95, top=279, seed=77768)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=96, top=430, seed=56281)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=97, top=35, seed=57632)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=98, top=111, seed=32227)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=99, top=446, seed=71420)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=100, top=158, seed=40259)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=101, top=356, seed=72785)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 8 != 4
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=102, top=107, seed=31286)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=103, top=184, seed=87333)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=104, top=256, seed=44282)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=105, top=92, seed=93044)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=106, top=445, seed=99220)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 10 != 5
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=107, top=405, seed=81881)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=108, top=347, seed=93328)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=109, top=452, seed=20997)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=110, top=204, seed=43366)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=111, top=190, seed=80554)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=112, top=434, seed=22523)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=113, top=147, seed=26837)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=114, top=453, seed=68908)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 18 != 9
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=115, top=348, seed=33522)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 12 != 6
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=116, top=379, seed=94175)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 16 != 8
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=117, top=290, seed=90035)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 6 != 3
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=118, top=427, seed=49757)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 14 != 7
+
+======================================================================
+FAIL: test_120_seeded_property_cases_hold_invariants (test_numberguess_invariants.NumberGuessInvariantTests) (case=119, top=11, seed=6937)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 188, in test_120_seeded_property_cases_hold_invariants
+    self.assertEqual(mod.guesses, len(guesses))
+AssertionError: 8 != 4
+
+======================================================================
+FAIL: test_ordinary_input_literal_hints_and_count (test_numberguess_invariants.NumberGuessInvariantTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 147, in test_ordinary_input_literal_hints_and_count
+    self.assertEqual(mod.guesses, 4)
+AssertionError: 8 != 4
+
+======================================================================
+FAIL: test_smallest_valid_input_literal (test_numberguess_invariants.NumberGuessInvariantTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/manroop/Desktop/Amazing-Python-Scripts/Number-Guess-Game/test_numberguess_invariants.py", line 134, in test_smallest_valid_input_literal
+    self.assertEqual(mod.guesses, 1)
+AssertionError: 2 != 1
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.009s
+
+FAILED (failures=122)
