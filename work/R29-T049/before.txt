@@ -1,0 +1,99 @@
+Python 3.14.7
+Command: python3 work/R29-T049/check.py
+test_scaling (__main__.SearchFileTests.test_scaling) ... 
+  test_scaling (__main__.SearchFileTests.test_scaling) (size=10) ... ERROR
+  test_scaling (__main__.SearchFileTests.test_scaling) (size=100) ... ERROR
+  test_scaling (__main__.SearchFileTests.test_scaling) (size=1000) ... ERROR
+test_smallest_and_ordinary_inputs (__main__.SearchFileTests.test_smallest_and_ordinary_inputs) ... 
+  test_smallest_and_ordinary_inputs (__main__.SearchFileTests.test_smallest_and_ordinary_inputs) (filenames=[]) ... ERROR
+  test_smallest_and_ordinary_inputs (__main__.SearchFileTests.test_smallest_and_ordinary_inputs) (filenames=['notes.txt', 'clip.mp4', 'trailer.mp4']) ... ERROR
+
+======================================================================
+ERROR: test_scaling (__main__.SearchFileTests.test_scaling) (size=10)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 66, in test_scaling
+    paths, batches = self.run_search(filenames)
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 37, in run_search
+    runpy.run_path(str(SOURCE), run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 293, in run_path
+  File "<frozen runpy>", line 266, in _get_code_from_file
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/Search_File/searching_specific_files.py", line 10
+    for _file in fnmatch.filter(_files, _pattern):
+    ^^^
+IndentationError: expected an indented block after 'for' statement on line 9
+
+======================================================================
+ERROR: test_scaling (__main__.SearchFileTests.test_scaling) (size=100)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 66, in test_scaling
+    paths, batches = self.run_search(filenames)
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 37, in run_search
+    runpy.run_path(str(SOURCE), run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 293, in run_path
+  File "<frozen runpy>", line 266, in _get_code_from_file
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/Search_File/searching_specific_files.py", line 10
+    for _file in fnmatch.filter(_files, _pattern):
+    ^^^
+IndentationError: expected an indented block after 'for' statement on line 9
+
+======================================================================
+ERROR: test_scaling (__main__.SearchFileTests.test_scaling) (size=1000)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 66, in test_scaling
+    paths, batches = self.run_search(filenames)
+                     ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 37, in run_search
+    runpy.run_path(str(SOURCE), run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 293, in run_path
+  File "<frozen runpy>", line 266, in _get_code_from_file
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/Search_File/searching_specific_files.py", line 10
+    for _file in fnmatch.filter(_files, _pattern):
+    ^^^
+IndentationError: expected an indented block after 'for' statement on line 9
+
+======================================================================
+ERROR: test_smallest_and_ordinary_inputs (__main__.SearchFileTests.test_smallest_and_ordinary_inputs) (filenames=[])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 53, in test_smallest_and_ordinary_inputs
+    self.run_search(filenames),
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 37, in run_search
+    runpy.run_path(str(SOURCE), run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 293, in run_path
+  File "<frozen runpy>", line 266, in _get_code_from_file
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/Search_File/searching_specific_files.py", line 10
+    for _file in fnmatch.filter(_files, _pattern):
+    ^^^
+IndentationError: expected an indented block after 'for' statement on line 9
+
+======================================================================
+ERROR: test_smallest_and_ordinary_inputs (__main__.SearchFileTests.test_smallest_and_ordinary_inputs) (filenames=['notes.txt', 'clip.mp4', 'trailer.mp4'])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 53, in test_smallest_and_ordinary_inputs
+    self.run_search(filenames),
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/work/R29-T049/check.py", line 37, in run_search
+    runpy.run_path(str(SOURCE), run_name="__main__")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 293, in run_path
+  File "<frozen runpy>", line 266, in _get_code_from_file
+  File "/Users/mayank/Documents/Amazing-Python-Scripts/Search_File/searching_specific_files.py", line 10
+    for _file in fnmatch.filter(_files, _pattern):
+    ^^^
+IndentationError: expected an indented block after 'for' statement on line 9
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+FAILED (errors=5)

@@ -1,0 +1,12 @@
+Python 3.14.7
+Command: python3 work/R29-T049/check.py
+test_scaling (__main__.SearchFileTests.test_scaling) ... ok
+test_smallest_and_ordinary_inputs (__main__.SearchFileTests.test_smallest_and_ordinary_inputs) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK
+n=10: counts=[10, 10, 10, 10, 10], median=10, range=10–10
+n=100: counts=[100, 100, 100, 100, 100], median=100, range=100–100
+n=1000: counts=[1000, 1000, 1000, 1000, 1000], median=1000, range=1000–1000
